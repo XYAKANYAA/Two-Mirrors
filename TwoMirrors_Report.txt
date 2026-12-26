@@ -1,0 +1,101 @@
+TwoMirrors.lean | SHA256 3b445bf81eb8b05801be9244b68d6873f95eeb818dbc3a9099ab258ecf457fbf
+info: downloading installer
+info: downloading https://releases.lean-lang.org/lean4/v4.12.0/lean-4.12.0-linux.tar.zst
+info: installing /root/.elan/toolchains/leanprover--lean4---v4.12.0
+
+leanprover/lean4:v4.12.0 installed - Lean (version 4.12.0, x86_64-unknown-linux-gnu, commit dc2533473114, Release)
+✔ [7/18] (Optional) Fetched proofwidgets:optRelease
+✔ [10/18] Built Cache.IO
+✔ [11/18] Built Cache.Hashing
+✔ [12/18] Built Cache.Hashing:c.o
+✔ [13/18] Built Cache.IO:c.o
+✔ [14/18] Built Cache.Requests
+✔ [15/18] Built Cache.Main
+✔ [16/18] Built Cache.Requests:c.o
+✔ [17/18] Built Cache.Main:c.o
+✔ [18/18] Built cache
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+
+100 1054k  100 1054k    0     0  3555k      0 --:--:-- --:--:-- --:--:-- 3555k
+
+installing leantar 0.1.13
+Attempting to download 5134 file(s)
+
+Downloaded: 1 file(s) [attempted 1/5134 = 0%]
+Downloaded: 61 file(s) [attempted 61/5134 = 1%]
+Downloaded: 161 file(s) [attempted 161/5134 = 3%]
+Downloaded: 269 file(s) [attempted 269/5134 = 5%]
+Downloaded: 387 file(s) [attempted 387/5134 = 7%]
+Downloaded: 508 file(s) [attempted 508/5134 = 9%]
+Downloaded: 630 file(s) [attempted 630/5134 = 12%]
+Downloaded: 749 file(s) [attempted 749/5134 = 14%]
+Downloaded: 873 file(s) [attempted 873/5134 = 17%]
+Downloaded: 996 file(s) [attempted 996/5134 = 19%]
+Downloaded: 1120 file(s) [attempted 1120/5134 = 21%]
+Downloaded: 1246 file(s) [attempted 1246/5134 = 24%]
+Downloaded: 1372 file(s) [attempted 1372/5134 = 26%]
+Downloaded: 1505 file(s) [attempted 1505/5134 = 29%]
+Downloaded: 1636 file(s) [attempted 1636/5134 = 31%]
+Downloaded: 1762 file(s) [attempted 1762/5134 = 34%]
+Downloaded: 1893 file(s) [attempted 1893/5134 = 36%]
+Downloaded: 2014 file(s) [attempted 2014/5134 = 39%]
+Downloaded: 2138 file(s) [attempted 2138/5134 = 41%]
+Downloaded: 2265 file(s) [attempted 2265/5134 = 44%]
+Downloaded: 2390 file(s) [attempted 2390/5134 = 46%]
+Downloaded: 2512 file(s) [attempted 2512/5134 = 48%]
+Downloaded: 2642 file(s) [attempted 2642/5134 = 51%]
+Downloaded: 2768 file(s) [attempted 2768/5134 = 53%]
+Downloaded: 2897 file(s) [attempted 2897/5134 = 56%]
+Downloaded: 3023 file(s) [attempted 3023/5134 = 58%]
+Downloaded: 3151 file(s) [attempted 3151/5134 = 61%]
+Downloaded: 3277 file(s) [attempted 3277/5134 = 63%]
+Downloaded: 3404 file(s) [attempted 3404/5134 = 66%]
+Downloaded: 3528 file(s) [attempted 3528/5134 = 68%]
+Downloaded: 3653 file(s) [attempted 3653/5134 = 71%]
+Downloaded: 3779 file(s) [attempted 3779/5134 = 73%]
+Downloaded: 3909 file(s) [attempted 3909/5134 = 76%]
+Downloaded: 4029 file(s) [attempted 4029/5134 = 78%]
+Downloaded: 4139 file(s) [attempted 4139/5134 = 80%]
+Downloaded: 4255 file(s) [attempted 4255/5134 = 82%]
+Downloaded: 4372 file(s) [attempted 4372/5134 = 85%]
+Downloaded: 4488 file(s) [attempted 4488/5134 = 87%]
+Downloaded: 4612 file(s) [attempted 4612/5134 = 89%]
+Downloaded: 4725 file(s) [attempted 4725/5134 = 92%]
+Downloaded: 4847 file(s) [attempted 4847/5134 = 94%]
+Downloaded: 4973 file(s) [attempted 4973/5134 = 96%]
+Downloaded: 5099 file(s) [attempted 5099/5134 = 99%]
+Downloaded: 5134 file(s) [attempted 5134/5134 = 100%] (100% success)
+Decompressing 5134 file(s)
+Unpacked in 60780 ms
+Completed successfully!
+info: mirrors: no previous manifest, creating one from scratch
+info: mathlib: cloning https://github.com/leanprover-community/mathlib4 to '././.lake/packages/mathlib'
+info: batteries: cloning https://github.com/leanprover-community/batteries to '././.lake/packages/batteries'
+info: Qq: cloning https://github.com/leanprover-community/quote4 to '././.lake/packages/Qq'
+info: aesop: cloning https://github.com/leanprover-community/aesop to '././.lake/packages/aesop'
+info: proofwidgets: cloning https://github.com/leanprover-community/ProofWidgets4 to '././.lake/packages/proofwidgets'
+info: importGraph: cloning https://github.com/leanprover-community/import-graph to '././.lake/packages/importGraph'
+info: LeanSearchClient: cloning https://github.com/leanprover-community/LeanSearchClient to '././.lake/packages/LeanSearchClient'
+info: Cli: cloning https://github.com/leanprover/lean4-cli to '././.lake/packages/Cli'
+info: mathlib: running post-update hooks
+809c3fb3b5c8f5d7dace56e200b426187516535a
+No files to download
+Decompressing 5134 file(s)
+Unpacked in 2446 ms
+Completed successfully!
+Lean (version 4.12.0, x86_64-unknown-linux-gnu, commit dc2533473114, Release)
+tmp2y0909gb/TwoMirrors.lean:16:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+tmp2y0909gb/TwoMirrors.lean:16:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+'TwoMirrors.projector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoMirrors.reverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoMirrors.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+TwoMirrors.projector PASS
+TwoMirrors.reverse PASS
+TwoMirrors.gap PASS
+TwoMirrors PASS (3/3)
